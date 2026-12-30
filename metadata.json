@@ -1,0 +1,6 @@
+{
+  "name": "Family Fridge | یخچال خانواده",
+  "description": "تابلوی یادداشت خرید خانوادگی برای غزل، کیارش و کیاشا به همراه پنل خرید پدر با طراحی درب یخچال.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

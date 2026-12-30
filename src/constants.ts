@@ -1,0 +1,140 @@
+import type { FridgeItem, Member, MemberId } from './types';
+
+export const MEMBERS: Record<MemberId, Member> = {
+  ghazal: {
+    id: 'ghazal',
+    name: 'غزل 🌸',
+    shortName: 'غزل',
+    avatar:
+      'https://lh3.googleusercontent.com/aida/ALJJyrCH6EpTzo-1BhWks5HUEqfwkw8LjWPDOO61Nypu8cumC9vQKzjYAIHssJU4xfrS3YGkzty8wpNdR_pEERvl0LMUfOj-StjSK5-0TrTYyaHPPjCYvw-p-1wXFP91jKQS-KtblzGDrOBXDFvFVAqf_cv7rrx3YC9foDdYye7xrtg8N5qwEQBAcUxGtGGKseEIVBN4KUwKr1-qsJAxD0VmmF-BJAEO-JiC30okHwvMkOhKCnsEpf8C',
+    accentClass: 'text-ghazal-accent',
+    bgClass: 'bg-ghazal-tint',
+    borderClass: 'border-ghazal-accent',
+    magnetBg: 'bg-ghazal-accent',
+  },
+  kiarash: {
+    id: 'kiarash',
+    name: 'کیارش 💙',
+    shortName: 'کیارش',
+    avatar:
+      'https://lh3.googleusercontent.com/aida/ALJJyrDsWnuSZW5D77YIqFPB-3wPznnB_XBWezFwZyZpFzVtr4tWnXb91GAiwfoz0CvbMclAn9wuPalMCDF-b9ekdsla4ApTB4P5GLxJGx5OMA683l2gBVbcdsJLVh5oy5a9F4LfEgwdWFUlsUfT5B5QrbLOGmnojzUeg9kqOaNSxt6bAper_K0Ln77jfti6vL8R0OdQ2oXNQoC3XiNChkAt_wsqkwSaPpXiBLDilEagD0YFlxyn8Y6meR3i',
+    accentClass: 'text-kiarash-accent',
+    bgClass: 'bg-kiarash-tint',
+    borderClass: 'border-kiarash-accent',
+    magnetBg: 'bg-kiarash-accent',
+  },
+  kiasha: {
+    id: 'kiasha',
+    name: 'کیاشا 💚',
+    shortName: 'کیاشا',
+    avatar:
+      'https://lh3.googleusercontent.com/aida/ALJJyrAAkbBwAeKftQZ6BX2UlqLiuKIDkYKocZDLB1FaKzw8faawmw60DuvZn_RIT1UjCWBPaksOzMRloBmuGgHYIWwoGQxoRP0gyEKYOapQIshh8r68VXNLpl538Ax3vVEDzl6mkQh19BfY3i3v718WH6vdP6MmN6kzBKtEPlp-qOjqaBP4Xbz78_NeY6CDwY4IYyXncSKV-rjte9Xs28t1_CNlXXrfwMCsQfmdcY6sXNZJzlf0je6vhw',
+    accentClass: 'text-kiasha-accent',
+    bgClass: 'bg-kiasha-tint',
+    borderClass: 'border-kiasha-accent',
+    magnetBg: 'bg-kiasha-accent',
+  },
+};
+
+export const MEMBER_LIST: Member[] = Object.values(MEMBERS);
+
+export const CATEGORIES: string[] = [
+  'مواد غذایی',
+  'میوه و سبزیجات',
+  'لبنیات',
+  'تنقلات',
+  'نوشیدنی',
+  'لوازم بهداشتی',
+  'لوازم خانه',
+  'سایر موارد',
+];
+
+export const STORAGE_KEY = 'family_fridge_items_v1';
+export const SB_CONFIG_KEY = 'family_fridge_supabase_v1';
+
+export const DEFAULT_ITEMS: FridgeItem[] = [
+  {
+    id: 'item-1',
+    memberId: 'ghazal',
+    name: 'توت‌فرنگی تازه',
+    category: 'میوه و سبزیجات',
+    qty: 2,
+    notes: 'بسته‌های درشت و شیرین برای اسموتی',
+    image: '',
+    requested: true,
+    status: 'pending',
+    createdAt: '۱۴۰۳/۱۰/۰۸',
+    timestamp: 1735550000000,
+    purchasedAt: '',
+  },
+  {
+    id: 'item-2',
+    memberId: 'ghazal',
+    name: 'شامپو نرم‌کننده',
+    category: 'لوازم بهداشتی',
+    qty: 1,
+    notes: 'مدل مخصوص موهای خشک',
+    image: '',
+    requested: true,
+    status: 'purchased',
+    createdAt: '۱۴۰۳/۱۰/۰۷',
+    timestamp: 1735450000000,
+    purchasedAt: '۱۴۰۳/۱۰/۰۸',
+  },
+  {
+    id: 'item-3',
+    memberId: 'kiarash',
+    name: 'شیر پرچرب کاله',
+    category: 'لبنیات',
+    qty: 3,
+    notes: 'بطری آبی‌رنگ کم‌لاکتوز یا پرچرب',
+    image: '',
+    requested: true,
+    status: 'pending',
+    createdAt: '۱۴۰۳/۱۰/۰۹',
+    timestamp: 1735560000000,
+    purchasedAt: '',
+  },
+  {
+    id: 'item-4',
+    memberId: 'kiarash',
+    name: 'آب پرتقال طبیعی',
+    category: 'نوشیدنی',
+    qty: 2,
+    notes: 'بدون شکر افزوده',
+    image: '',
+    requested: false,
+    status: 'pending',
+    createdAt: '۱۴۰۳/۱۰/۰۶',
+    timestamp: 1735350000000,
+    purchasedAt: '',
+  },
+  {
+    id: 'item-5',
+    memberId: 'kiasha',
+    name: 'چیپس سرکه‌ای و پفک',
+    category: 'تنقلات',
+    qty: 2,
+    notes: 'برای فیلم آخر هفته',
+    image: '',
+    requested: true,
+    status: 'pending',
+    createdAt: '۱۴۰۳/۱۰/۰۹',
+    timestamp: 1735565000000,
+    purchasedAt: '',
+  },
+  {
+    id: 'item-6',
+    memberId: 'kiasha',
+    name: 'دستمال کاغذی جعبه‌ای',
+    category: 'لوازم خانه',
+    qty: 4,
+    notes: 'بسته چهارعددی اقتصادی',
+    image: '',
+    requested: true,
+    status: 'purchased',
+    createdAt: '۱۴۰۳/۱۰/۰۵',
+    timestamp: 1735250000000,
+    purchasedAt: '۱۴۰۳/۱۰/۰۶',
+  },
+];

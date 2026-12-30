@@ -1,0 +1,474 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Family Fridge Mobile | یخچال خانواده</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c67c2266a067f525===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'fridge-ice': '#E8F4FD',
+        'fridge-frost': '#D4EBFA',
+        'note-cream': '#FFFDF6',
+        'note-pending': '#FFF4ED',
+        'note-purchased': '#ECFDF3',
+        'ghazal-accent': '#BE185D',
+        'ghazal-tint': '#FCE7F3',
+        'kiarash-accent': '#2563EB',
+        'kiarash-tint': '#DBEAFE',
+        'kiasha-accent': '#059669',
+        'kiasha-tint': '#D1FAE5',
+        'success': '#15803D',
+        'warning': '#AD5F05',
+        'light-primary': '#005F93',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D78B4',
+        'light-on-primary-container': '#F7F9FF',
+        'light-secondary': '#944A00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDE4',
+        'light-on-secondary-container': '#663100',
+        'light-tertiary': '#006841',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#C0FFD7',
+        'light-on-tertiary-container': '#003921',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F2',
+        'light-on-background': '#1C1C18',
+        'light-surface': '#FCF9F2',
+        'light-surface-dim': '#DCDAD3',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EC',
+        'light-surface-container': '#F0EEE7',
+        'light-surface-container-high': '#EBE8E1',
+        'light-surface-container-highest': '#E5E2DB',
+        'light-on-surface': '#1C1C18',
+        'light-surface-variant': '#DCE3ED',
+        'light-on-surface-variant': '#404750',
+        'light-outline': '#707881',
+        'light-outline-variant': '#C0C7D1',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '46px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['26px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    [hidden] { display: none !important; }
+    .note-shadow {
+      box-shadow: 0 6px 14px -4px rgba(0, 60, 100, 0.08), 0 2px 4px rgba(0, 0, 0, 0.04);
+    }
+    .magnet-dot {
+      box-shadow: inset 0 -2px 3px rgba(0, 0, 0, 0.2), 0 2px 4px rgba(0, 0, 0, 0.18);
+    }
+    dialog::backdrop {
+      background-color: rgba(28, 28, 24, 0.45);
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-fridge-ice text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex flex-col bg-light-surface">
+
+    <!-- Mobile Fridge Door Header -->
+    <header class="bg-fridge-ice border-b border-fridge-frost px-gutter-md py-gutter-md space-y-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded-lg bg-light-surface-container-lowest border border-fridge-frost flex items-center justify-center shadow-sm shrink-0">
+            <i data-lucide="refrigerator" class="w-5 h-5 text-light-primary" aria-hidden="true"></i>
+          </div>
+          <div>
+            <h1 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-surface">
+              یخچال خانواده ما 🧊
+            </h1>
+          </div>
+        </div>
+
+        <button type="button" onclick="navigateDadPanel()" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary shadow-sm">
+          <i data-lucide="shopping-basket" class="w-4 h-4" aria-hidden="true"></i>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">پنل پدر</span>
+          <span id="dad-pending-badge" class="px-1.5 py-0.5 rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-sm tabular-nums">۰</span>
+        </button>
+      </div>
+
+      <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+        هرچی لازم داری، اینجا یادداشت کن تا توی خرید بعدی فراموش نشه!
+      </p>
+
+      <!-- Horizontal Scrollable Member Cards -->
+      <section aria-label="انتخاب اعضای خانواده">
+        <div id="member-cards-row" class="flex gap-gutter-sm overflow-x-auto pb-gutter-xs snap-x">
+          <!-- Rendered by JS -->
+        </div>
+      </section>
+    </header>
+
+    <!-- Main Mobile Content -->
+    <main class="flex-1 p-gutter-md space-y-gutter-md">
+
+      <!-- VIEW 1: HOME -->
+      <section id="view-home" class="space-y-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">یادداشت‌های یخچال</h2>
+          <select id="home-sort-select" onchange="renderApp()" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest py-gutter-xs px-gutter-sm text-label-sm font-label text-light-on-surface">
+            <option value="newest">جدیدترین</option>
+            <option value="oldest">قدیمی‌ترین</option>
+          </select>
+        </div>
+
+        <div id="home-notes-grid" class="grid grid-cols-1 gap-gutter-md">
+          <!-- Rendered by JS -->
+        </div>
+      </section>
+
+      <!-- VIEW 2: MEMBER LIST -->
+      <section id="view-member" hidden class="space-y-gutter-md">
+        <div id="member-banner" class="rounded-lg p-gutter-md border space-y-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <img id="member-view-avatar" src alt class="w-10 h-10 rounded-full object-cover border-2 border-light-surface-container-lowest">
+              <div>
+                <h2 id="member-view-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">لیست خرید غزل 🌸</h2>
+                <p id="member-view-stats" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums"></p>
+              </div>
+            </div>
+            <button type="button" onclick="navigateHome()" class="px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface">
+              بازگشت
+            </button>
+          </div>
+
+          <button type="button" onclick="openProductModal()" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-light-primary text-light-on-primary shadow-sm font-label text-label-lg">
+            <i data-lucide="plus" class="w-4 h-4" aria-hidden="true"></i>
+            <span>+ افزودن محصول جدید</span>
+          </button>
+        </div>
+
+        <div id="member-notes-grid" class="grid grid-cols-1 gap-gutter-md">
+          <!-- Rendered by JS -->
+        </div>
+      </section>
+
+      <!-- VIEW 3: DAD'S PANEL -->
+      <section id="view-dad" hidden class="space-y-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">پنل خرید پدر 🛒</h2>
+          <button type="button" onclick="navigateHome()" class="px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm">
+            بازگشت
+          </button>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-xs">
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-sm text-center">
+            <p class="font-label text-label-sm text-light-on-surface-variant">کل</p>
+            <p id="stat-total" class="font-headline text-headline-md text-light-primary tabular-nums">۰</p>
+          </div>
+          <div class="bg-note-pending border border-light-secondary-container rounded-md p-gutter-sm text-center">
+            <p class="font-label text-label-sm text-light-secondary">در انتظار</p>
+            <p id="stat-pending" class="font-headline text-headline-md text-light-secondary tabular-nums">۰</p>
+          </div>
+          <div class="bg-note-purchased border border-light-tertiary-container rounded-md p-gutter-sm text-center">
+            <p class="font-label text-label-sm text-light-on-tertiary-container">خریداری</p>
+            <p id="stat-purchased" class="font-headline text-headline-md text-light-on-tertiary-container tabular-nums">۰</p>
+          </div>
+        </div>
+
+        <div class="space-y-gutter-sm">
+          <input id="dad-search-input" type="search" oninput="renderApp()" placeholder="جست‌وجوی نام محصول..." class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md">
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <select id="dad-member-filter" onchange="renderApp()" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest py-gutter-xs px-gutter-sm text-label-sm font-label">
+              <option value="all">همه اعضا</option>
+              <option value="ghazal">غزل 🌸</option>
+              <option value="kiarash">کیارش 💙</option>
+              <option value="kiasha">کیاشا 💚</option>
+            </select>
+            <select id="dad-category-filter" onchange="renderApp()" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest py-gutter-xs px-gutter-sm text-label-sm font-label">
+              <option value="all">همه دسته‌ها</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="dad-notes-grid" class="grid grid-cols-1 gap-gutter-md">
+          <!-- Rendered by JS -->
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- ADD / EDIT MODAL -->
+  <dialog id="product-modal" class="rounded-xl bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant p-gutter-md shadow-xl w-[92%] max-w-md">
+    <form id="product-form" onsubmit="handleProductSubmit(event)" class="space-y-gutter-md" novalidate>
+      <header class="flex items-center justify-between pb-gutter-xs border-b border-light-outline-variant">
+        <h2 id="product-modal-title" class="font-headline text-headline-md">افزودن محصول جدید</h2>
+        <button type="button" onclick="closeProductModal()" aria-label="بستن" class="w-8 h-8 rounded-full bg-light-surface-container-low flex items-center justify-center">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </header>
+      <input type="hidden" id="form-item-id">
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg">نام محصول *</span>
+        <input id="form-name" type="text" required placeholder="مثلاً: شیر پرچرب کاله" class="w-full rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm text-body-md">
+        <span id="form-name-error" hidden class="font-label text-label-sm text-light-error">لطفاً نام محصول را وارد کنید.</span>
+      </label>
+      <div class="grid grid-cols-2 gap-gutter-sm">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm">دسته‌بندی</span>
+          <select id="form-category" class="w-full rounded-md border border-light-outline-variant px-gutter-sm py-gutter-sm text-body-md"></select>
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm">تعداد</span>
+          <input id="form-qty" type="number" min="1" max="99" value="1" class="w-full rounded-md border border-light-outline-variant px-gutter-sm py-gutter-sm text-body-md tabular-nums">
+        </label>
+      </div>
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-sm">توضیحات (اختیاری)</span>
+        <textarea id="form-notes" rows="2" class="w-full rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm text-body-md"></textarea>
+      </label>
+      <footer class="flex items-center justify-end gap-gutter-sm">
+        <button type="button" onclick="closeProductModal()" class="px-gutter-md py-gutter-sm rounded-md bg-light-surface-container font-label text-label-lg">انصراف</button>
+        <button type="submit" class="px-gutter-lg py-gutter-sm rounded-md bg-light-primary text-light-on-primary font-label text-label-lg">ثبت</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <div id="toast" hidden role="status" class="fixed bottom-4 left-1/2 -translate-x-1/2 z-50 px-gutter-md py-gutter-xs rounded-full bg-light-on-surface text-light-surface-container-lowest shadow-lg font-label text-label-sm">
+    <span id="toast-message"></span>
+  </div>
+
+  <script data-stitch-original-script="1eec56452dddcc39===../../images/avatar_ghazal.jpg|||668472bf50353bfd===../../images/avatar_kiarash.jpg|||6dddd299f9b39cda===../../images/avatar_kiasha.jpg">
+    const MEMBERS = {
+      ghazal: { id: 'ghazal', name: 'غزل 🌸', shortName: 'غزل', avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrCH6EpTzo-1BhWks5HUEqfwkw8LjWPDOO61Nypu8cumC9vQKzjYAIHssJU4xfrS3YGkzty8wpNdR_pEERvl0LMUfOj-StjSK5-0TrTYyaHPPjCYvw-p-1wXFP91jKQS-KtblzGDrOBXDFvFVAqf_cv7rrx3YC9foDdYye7xrtg8N5qwEQBAcUxGtGGKseEIVBN4KUwKr1-qsJAxD0VmmF-BJAEO-JiC30okHwvMkOhKCnsEpf8C', accentClass: 'text-ghazal-accent', bgClass: 'bg-ghazal-tint', borderClass: 'border-ghazal-accent', magnetBg: 'bg-ghazal-accent' },
+      kiarash: { id: 'kiarash', name: 'کیارش 💙', shortName: 'کیارش', avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrDsWnuSZW5D77YIqFPB-3wPznnB_XBWezFwZyZpFzVtr4tWnXb91GAiwfoz0CvbMclAn9wuPalMCDF-b9ekdsla4ApTB4P5GLxJGx5OMA683l2gBVbcdsJLVh5oy5a9F4LfEgwdWFUlsUfT5B5QrbLOGmnojzUeg9kqOaNSxt6bAper_K0Ln77jfti6vL8R0OdQ2oXNQoC3XiNChkAt_wsqkwSaPpXiBLDilEagD0YFlxyn8Y6meR3i', accentClass: 'text-kiarash-accent', bgClass: 'bg-kiarash-tint', borderClass: 'border-kiarash-accent', magnetBg: 'bg-kiarash-accent' },
+      kiasha: { id: 'kiasha', name: 'کیاشا 💚', shortName: 'کیاشا', avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrAAkbBwAeKftQZ6BX2UlqLiuKIDkYKocZDLB1FaKzw8faawmw60DuvZn_RIT1UjCWBPaksOzMRloBmuGgHYIWwoGQxoRP0gyEKYOapQIshh8r68VXNLpl538Ax3vVEDzl6mkQh19BfY3i3v718WH6vdP6MmN6kzBKtEPlp-qOjqaBP4Xbz78_NeY6CDwY4IYyXncSKV-rjte9Xs28t1_CNlXXrfwMCsQfmdcY6sXNZJzlf0je6vhw', accentClass: 'text-kiasha-accent', bgClass: 'bg-kiasha-tint', borderClass: 'border-kiasha-accent', magnetBg: 'bg-kiasha-accent' }
+    };
+    const CATEGORIES = ['مواد غذایی', 'میوه و سبزیجات', 'لبنیات', 'تنقلات', 'نوشیدنی', 'لوازم بهداشتی', 'لوازم خانه', 'سایر موارد'];
+    const STORAGE_KEY = 'family_fridge_items_v1';
+    const DEFAULT_ITEMS = [
+      { id: 'item-1', memberId: 'ghazal', name: 'توت‌فرنگی تازه', category: 'میوه و سبزیجات', qty: 2, notes: 'بسته‌های درشت و شیرین برای اسموتی', requested: true, status: 'pending', createdAt: '۱۴۰۳/۱۰/۰۸', timestamp: 1735550000000, purchasedAt: '' },
+      { id: 'item-2', memberId: 'ghazal', name: 'شامپو نرم‌کننده', category: 'لوازم بهداشتی', qty: 1, notes: 'مدل مخصوص موهای خشک', requested: true, status: 'purchased', createdAt: '۱۴۰۳/۱۰/۰۷', timestamp: 1735450000000, purchasedAt: '۱۴۰۳/۱۰/۰۸' },
+      { id: 'item-3', memberId: 'kiarash', name: 'شیر پرچرب کاله', category: 'لبنیات', qty: 3, notes: 'بطری آبی‌رنگ پرچرب', requested: true, status: 'pending', createdAt: '۱۴۰۳/۱۰/۰۹', timestamp: 1735560000000, purchasedAt: '' },
+      { id: 'item-5', memberId: 'kiasha', name: 'چیپس سرکه‌ای و پفک', category: 'تنقلات', qty: 2, notes: 'برای فیلم آخر هفته', requested: true, status: 'pending', createdAt: '۱۴۰۳/۱۰/۰۹', timestamp: 1735565000000, purchasedAt: '' }
+    ];
+
+    let state = { view: 'home', selectedMember: null, items: [] };
+
+    function safeRead(k, fb) { try { const r = window.localStorage.getItem(k); return r ? JSON.parse(r) : fb; } catch (e) { return fb; } }
+    function safeWrite(k, v) { try { window.localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+    function toFa(v) { return String(v).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]); }
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      document.getElementById('toast-message').textContent = msg;
+      t.hidden = false;
+      clearTimeout(window.__tt);
+      window.__tt = setTimeout(() => { t.hidden = true; }, 2400);
+    }
+
+    function navigateHome() { state.view = 'home'; state.selectedMember = null; renderApp(); }
+    function navigateMember(id) { state.view = 'member'; state.selectedMember = id; renderApp(); }
+    function navigateDadPanel() { state.view = 'dad'; state.selectedMember = null; renderApp(); }
+
+    function renderMemberCards() {
+      document.getElementById('member-cards-row').innerHTML = Object.values(MEMBERS).map(m => {
+        const list = state.items.filter(i => i.memberId === m.id);
+        const unp = list.filter(i => i.status === 'pending').length;
+        const active = state.view === 'member' && state.selectedMember === m.id;
+        return `
+          <div role="button" tabindex="0" onclick="navigateMember('${m.id}')" class="min-w-[205px] snap-start rounded-lg p-gutter-sm cursor-pointer ${active ? m.bgClass + ' border-2 ' + m.borderClass : 'bg-light-surface-container-lowest border border-light-outline-variant shadow-sm'}">
+            <div class="flex items-center gap-gutter-sm">
+              <img src="${m.avatar}" alt="${m.shortName}" class="w-10 h-10 rounded-full object-cover border border-light-outline-variant">
+              <div>
+                <h3 class="font-title text-title-md text-light-on-surface">${m.name}</h3>
+                <p class="font-label text-label-sm ${m.accentClass} tabular-nums">${toFa(unp)} در انتظار • ${toFa(list.length)} کل</p>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderProductCard(item, showOwner) {
+      const m = MEMBERS[item.memberId];
+      const bought = item.status === 'purchased';
+      return `
+        <article class="relative rounded-lg p-gutter-md note-shadow border flex flex-col gap-gutter-sm ${bought ? 'bg-note-purchased border-light-tertiary-container' : 'bg-note-cream border-light-outline-variant'}">
+          <div class="absolute -top-2 left-1/2 -translate-x-1/2 w-4 h-4 rounded-full ${bought ? 'bg-success' : m.magnetBg} magnet-dot border-2 border-light-surface-container-lowest" aria-hidden="true"></div>
+          <div class="flex items-start justify-between gap-gutter-xs pt-gutter-xs">
+            <div>
+              <div class="flex flex-wrap gap-gutter-xs mb-1">
+                <span class="px-gutter-sm py-0.5 rounded-full bg-fridge-ice text-light-primary font-label text-label-sm">${item.category}</span>
+                ${showOwner ? `<span class="px-gutter-sm py-0.5 rounded-full ${m.bgClass} ${m.accentClass} font-label text-label-sm">${m.name}</span>` : ''}
+              </div>
+              <h3 class="font-title text-title-md text-light-on-surface ${bought ? 'line-through opacity-75' : ''}">${item.name}</h3>
+            </div>
+            <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">${toFa(item.qty)} عدد</span>
+          </div>
+          ${item.notes ? `<p class="font-body text-body-md text-light-on-surface-variant">${item.notes}</p>` : ''}
+          <footer class="pt-gutter-xs border-t border-light-outline-variant flex items-center justify-between gap-gutter-xs">
+            ${bought ? `
+              <span class="font-label text-label-sm text-light-on-tertiary-container">خریداری شد ✅ (${item.purchasedAt})</span>
+            ` : `
+              <button type="button" onclick="toggleRequest('${item.id}')" class="px-gutter-sm py-1 rounded-full border font-label text-label-sm ${item.requested ? 'bg-note-pending text-light-secondary border-light-secondary-container' : 'bg-light-surface-container-lowest text-light-on-surface-variant border-light-outline-variant'}">لطفاً بخر ❤️</button>
+              <button type="button" onclick="togglePurchased('${item.id}')" class="px-gutter-md py-1 rounded-md bg-light-tertiary text-light-on-tertiary font-label text-label-sm">خریداری شد</button>
+            `}
+          </footer>
+        </article>
+      `;
+    }
+
+    function toggleRequest(id) {
+      const it = state.items.find(i => i.id === id);
+      if (!it) return;
+      it.requested = !it.requested;
+      safeWrite(STORAGE_KEY, state.items);
+      showToast(it.requested ? 'درخواست خرید ثبت شد ❤️' : 'درخواست لغو شد');
+      renderApp();
+    }
+
+    function togglePurchased(id) {
+      const it = state.items.find(i => i.id === id);
+      if (!it) return;
+      it.status = 'purchased';
+      it.purchasedAt = '۱۴۰۳/۱۰/۰۹';
+      safeWrite(STORAGE_KEY, state.items);
+      showToast('خریداری شد ✅');
+      renderApp();
+    }
+
+    function openProductModal() {
+      document.getElementById('form-name').value = '';
+      document.getElementById('form-notes').value = '';
+      document.getElementById('form-qty').value = 1;
+      document.getElementById('form-name-error').hidden = true;
+      document.getElementById('product-modal').showModal();
+    }
+    function closeProductModal() { document.getElementById('product-modal').close(); }
+    function handleProductSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('form-name').value.trim();
+      if (!name) { document.getElementById('form-name-error').hidden = false; return; }
+      state.items.unshift({
+        id: 'item-' + Date.now(),
+        memberId: state.selectedMember || 'ghazal',
+        name,
+        category: document.getElementById('form-category').value,
+        qty: Math.max(1, Number(document.getElementById('form-qty').value) || 1),
+        notes: document.getElementById('form-notes').value.trim(),
+        requested: true,
+        status: 'pending',
+        createdAt: '۱۴۰۳/۱۰/۰۹',
+        timestamp: Date.now(),
+        purchasedAt: ''
+      });
+      safeWrite(STORAGE_KEY, state.items);
+      closeProductModal();
+      showToast('محصول اضافه شد 🎉');
+      renderApp();
+    }
+
+    function renderApp() {
+      renderMemberCards();
+      document.getElementById('dad-pending-badge').textContent = toFa(state.items.filter(i => i.status === 'pending').length);
+      document.getElementById('view-home').hidden = state.view !== 'home';
+      document.getElementById('view-member').hidden = state.view !== 'member';
+      document.getElementById('view-dad').hidden = state.view !== 'dad';
+
+      if (state.view === 'home') {
+        const dir = document.getElementById('home-sort-select').value;
+        const list = [...state.items].sort((a, b) => dir === 'newest' ? b.timestamp - a.timestamp : a.timestamp - b.timestamp);
+        document.getElementById('home-notes-grid').innerHTML = list.map(i => renderProductCard(i, true)).join('');
+      }
+      if (state.view === 'member' && state.selectedMember) {
+        const m = MEMBERS[state.selectedMember];
+        const b = document.getElementById('member-banner');
+        b.className = `rounded-lg p-gutter-md border space-y-gutter-sm ${m.bgClass} ${m.borderClass}`;
+        document.getElementById('member-view-avatar').src = m.avatar;
+        document.getElementById('member-view-title').textContent = `لیست خرید ${m.name}`;
+        const list = state.items.filter(i => i.memberId === m.id);
+        document.getElementById('member-view-stats').textContent = `${toFa(list.length)} مورد • ${toFa(list.filter(i => i.status === 'pending').length)} در انتظار`;
+        document.getElementById('member-notes-grid').innerHTML = list.map(i => renderProductCard(i, false)).join('');
+      }
+      if (state.view === 'dad') {
+        document.getElementById('stat-total').textContent = toFa(state.items.length);
+        document.getElementById('stat-pending').textContent = toFa(state.items.filter(i => i.status === 'pending').length);
+        document.getElementById('stat-purchased').textContent = toFa(state.items.filter(i => i.status === 'purchased').length);
+        const q = document.getElementById('dad-search-input').value.trim().toLowerCase();
+        const mf = document.getElementById('dad-member-filter').value;
+        const cf = document.getElementById('dad-category-filter').value;
+        const list = state.items.filter(i => (mf === 'all' || i.memberId === mf) && (cf === 'all' || i.category === cf) && (!q || i.name.toLowerCase().includes(q)));
+        document.getElementById('dad-notes-grid').innerHTML = list.map(i => renderProductCard(i, true)).join('');
+      }
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const opts = CATEGORIES.map(c => `<option value="${c}">${c}</option>`).join('');
+      document.getElementById('form-category').innerHTML = opts;
+      document.getElementById('dad-category-filter').innerHTML = '<option value="all">همه دسته‌ها</option>' + opts;
+      state.items = safeRead(STORAGE_KEY, DEFAULT_ITEMS);
+      renderApp();
+    });
+  </script>
+
+
+</body></html>

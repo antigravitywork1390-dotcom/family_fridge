@@ -1,0 +1,1119 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Family Fridge | یخچال خانواده</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c67c2266a067f525===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'fridge-ice': '#E8F4FD',
+        'fridge-frost': '#D4EBFA',
+        'note-cream': '#FFFDF6',
+        'note-pending': '#FFF4ED',
+        'note-purchased': '#ECFDF3',
+        'ghazal-accent': '#BE185D',
+        'ghazal-tint': '#FCE7F3',
+        'kiarash-accent': '#2563EB',
+        'kiarash-tint': '#DBEAFE',
+        'kiasha-accent': '#059669',
+        'kiasha-tint': '#D1FAE5',
+        'success': '#15803D',
+        'warning': '#AD5F05',
+        'light-primary': '#005F93',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D78B4',
+        'light-on-primary-container': '#F7F9FF',
+        'light-secondary': '#944A00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDE4',
+        'light-on-secondary-container': '#663100',
+        'light-tertiary': '#006841',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#C0FFD7',
+        'light-on-tertiary-container': '#003921',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F2',
+        'light-on-background': '#1C1C18',
+        'light-surface': '#FCF9F2',
+        'light-surface-dim': '#DCDAD3',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EC',
+        'light-surface-container': '#F0EEE7',
+        'light-surface-container-high': '#EBE8E1',
+        'light-surface-container-highest': '#E5E2DB',
+        'light-on-surface': '#1C1C18',
+        'light-surface-variant': '#DCE3ED',
+        'light-on-surface-variant': '#404750',
+        'light-outline': '#707881',
+        'light-outline-variant': '#C0C7D1',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '46px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['26px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    [hidden] { display: none !important; }
+    .fridge-shadow {
+      box-shadow: 0 20px 50px -12px rgba(0, 95, 147, 0.14), 0 4px 16px rgba(0, 0, 0, 0.04);
+    }
+    .note-shadow {
+      box-shadow: 0 6px 16px -4px rgba(0, 60, 100, 0.08), 0 2px 4px rgba(0, 0, 0, 0.04);
+    }
+    .magnet-dot {
+      box-shadow: inset 0 -2px 3px rgba(0, 0, 0, 0.2), 0 2px 4px rgba(0, 0, 0, 0.18);
+    }
+    dialog::backdrop {
+      background-color: rgba(28, 28, 24, 0.45);
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-fridge-ice text-light-on-surface font-body antialiased selection:bg-fridge-frost selection:text-light-primary">
+
+  <!-- Outer Kitchen Backdrop -->
+  <div class="min-h-screen py-gutter-lg px-gutter-md md:px-gutter-xl flex flex-col items-center">
+
+    <!-- Refrigerator Door Frame -->
+    <div class="w-full max-w-6xl bg-light-surface-container-lowest border-2 border-fridge-frost rounded-xl fridge-shadow overflow-hidden relative">
+
+      <!-- Subtle Fridge Handle Accent (Left edge in RTL) -->
+      <div class="hidden lg:block absolute left-3 top-36 w-2 h-32 rounded-full bg-light-surface-variant border border-light-outline-variant opacity-80 pointer-events-none" aria-hidden="true"></div>
+
+      <!-- Top Fridge Door Header -->
+      <header class="bg-fridge-ice border-b border-fridge-frost px-gutter-lg py-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-gutter-md">
+          <div class="flex items-start gap-gutter-md">
+            <div class="w-12 h-12 rounded-lg bg-light-surface-container-lowest border border-fridge-frost flex items-center justify-center shadow-sm shrink-0">
+              <i data-lucide="refrigerator" class="w-6 h-6 text-light-primary" aria-hidden="true"></i>
+            </div>
+            <div>
+              <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+                یخچال خانواده ما 🧊
+              </h1>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs text-pretty">
+                هرچی لازم داری، اینجا یادداشت کن تا توی خرید بعدی فراموش نشه!
+              </p>
+            </div>
+          </div>
+
+          <!-- Global Navigation & Sync Actions -->
+          <nav class="flex flex-wrap items-center gap-gutter-sm" aria-label="ناوبری اصلی">
+            <button id="nav-home-btn" type="button" onclick="navigateHome()" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-fridge-frost transition-colors duration-state-change">
+              <i data-lucide="home" class="w-4 h-4 text-light-primary" aria-hidden="true"></i>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">درب یخچال</span>
+            </button>
+
+            <button id="nav-dad-btn" type="button" onclick="navigateDadPanel()" data-component-id="button-with-icon" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-md bg-light-primary text-light-on-primary shadow-sm hover:bg-light-primary-container transition-transform duration-state-change active:scale-95">
+              <i data-lucide="shopping-basket" class="w-4 h-4" aria-hidden="true"></i>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">پنل خرید پدر</span>
+              <span id="dad-pending-badge" class="px-gutter-sm py-0.5 rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-sm tabular-nums">۰</span>
+            </button>
+
+            <button id="nav-sync-btn" type="button" onclick="openSyncModal()" aria-label="تنظیمات همگام‌سازی آنلاین" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <i data-lucide="cloud" class="w-4 h-4 text-light-primary" aria-hidden="true"></i>
+              <span id="sync-status-label" data-design-text-token="label-sm" class="font-label text-label-sm">ذخیره محلی</span>
+            </button>
+          </nav>
+        </div>
+
+        <!-- 3 Family Member Magnet Cards Row -->
+        <section class="mt-gutter-lg" aria-label="انتخاب اعضای خانواده">
+          <div id="member-cards-row" class="flex md:grid md:grid-cols-3 gap-gutter-md overflow-x-auto pb-gutter-xs snap-x">
+            <!-- Rendered by JS -->
+          </div>
+        </section>
+      </header>
+
+      <!-- Main Fridge Board Content -->
+      <main class="p-gutter-lg bg-light-surface min-h-[540px]">
+
+        <!-- VIEW 1: HOME FRIDGE OVERVIEW -->
+        <section id="view-home" class="space-y-gutter-lg">
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-md bg-note-cream border border-light-outline-variant rounded-lg p-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <i data-lucide="sparkles" class="w-5 h-5 text-warning shrink-0" aria-hidden="true"></i>
+              <div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">یادداشت‌های فعال روی یخچال</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">روی کارت هر عضو کلیک کنید تا وارد لیست اختصاصی او شوید، یا آخرین درخواست‌ها را اینجا ببینید.</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-sm shrink-0">
+              <label class="flex items-center gap-gutter-xs text-label-sm text-light-on-surface-variant">
+                <i data-lucide="arrow-up-down" class="w-4 h-4" aria-hidden="true"></i>
+                <select id="home-sort-select" onchange="renderApp()" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest py-gutter-xs px-gutter-sm text-label-sm font-label text-light-on-surface">
+                  <option value="newest">جدیدترین یادداشت‌ها</option>
+                  <option value="oldest">قدیمی‌ترین یادداشت‌ها</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <div id="home-notes-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md items-stretch">
+            <!-- Rendered by JS -->
+          </div>
+        </section>
+
+        <!-- VIEW 2: MEMBER DEDICATED SHOPPING LIST -->
+        <section id="view-member" hidden class="space-y-gutter-lg">
+          <div id="member-banner" class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-md rounded-lg p-gutter-md border">
+            <div class="flex items-center gap-gutter-md">
+              <button type="button" onclick="navigateHome()" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-fridge-ice transition-colors duration-state-change">
+                <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">بازگشت</span>
+              </button>
+              <img id="member-view-avatar" src alt class="w-12 h-12 rounded-full object-cover border-2 border-light-surface-container-lowest shadow-sm">
+              <div>
+                <h2 id="member-view-title" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">لیست خرید غزل 🌸</h2>
+                <p id="member-view-stats" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums"></p>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <select id="member-sort-select" onchange="renderApp()" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest py-gutter-sm px-gutter-md text-label-sm font-label text-light-on-surface">
+                <option value="newest">مرتب‌سازی: جدیدترین</option>
+                <option value="oldest">مرتب‌سازی: قدیمی‌ترین</option>
+              </select>
+
+              <button type="button" onclick="openProductModal()" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-md bg-light-primary text-light-on-primary shadow-sm hover:bg-light-primary-container transition-transform duration-state-change active:scale-95">
+                <i data-lucide="plus" class="w-5 h-5" aria-hidden="true"></i>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">+ افزودن محصول جدید</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="member-notes-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md items-stretch">
+            <!-- Rendered by JS -->
+          </div>
+        </section>
+
+        <!-- VIEW 3: DAD'S SHOPPING PANEL -->
+        <section id="view-dad" hidden class="space-y-gutter-lg">
+          <!-- Header & Back -->
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <button type="button" onclick="navigateHome()" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-fridge-ice transition-colors duration-state-change">
+                <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">بازگشت به صفحه اصلی</span>
+              </button>
+              <div>
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">پنل خرید پدر 🛒</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">تمام درخواست‌های خرید غزل، کیارش و کیاشا در یک نگاه</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Top Stats Row -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md shadow-sm flex items-center justify-between">
+              <div>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">مجموع محصولات درخواستی</p>
+                <p id="stat-total" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums mt-gutter-xs">۰</p>
+              </div>
+              <div class="w-11 h-11 rounded-full bg-fridge-ice flex items-center justify-center text-light-primary">
+                <i data-lucide="clipboard-list" class="w-5 h-5" aria-hidden="true"></i>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-note-pending border border-light-secondary-container rounded-lg p-gutter-md shadow-sm flex items-center justify-between">
+              <div>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">تعداد محصولات خریداری‌نشده</p>
+                <p id="stat-pending" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-secondary tabular-nums mt-gutter-xs">۰</p>
+              </div>
+              <div class="w-11 h-11 rounded-full bg-light-surface-container-lowest flex items-center justify-center text-light-secondary">
+                <i data-lucide="shopping-cart" class="w-5 h-5" aria-hidden="true"></i>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-note-purchased border border-light-tertiary-container rounded-lg p-gutter-md shadow-sm flex items-center justify-between">
+              <div>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-tertiary-container">تعداد محصولات خریداری‌شده</p>
+                <p id="stat-purchased" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-tertiary-container tabular-nums mt-gutter-xs">۰</p>
+              </div>
+              <div class="w-11 h-11 rounded-full bg-light-surface-container-lowest flex items-center justify-center text-success">
+                <i data-lucide="check-circle-2" class="w-5 h-5" aria-hidden="true"></i>
+              </div>
+            </article>
+          </div>
+
+          <!-- Search & Filter Bar -->
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md grid grid-cols-1 md:grid-cols-4 gap-gutter-md items-end">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">جست‌وجوی نام محصول</span>
+              <div class="relative flex items-center">
+                <span aria-hidden="true" class="absolute right-3 text-light-on-surface-variant pointer-events-none">
+                  <i data-lucide="search" class="w-4 h-4"></i>
+                </span>
+                <input id="dad-search-input" type="search" oninput="renderApp()" placeholder="مثلاً: شیر، توت‌فرنگی..." class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low pr-10 pl-gutter-md py-gutter-sm text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+              </div>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">فیلتر بر اساس شخص</span>
+              <select id="dad-member-filter" onchange="renderApp()" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low py-gutter-sm px-gutter-md text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+                <option value="all">همه اعضای خانواده</option>
+                <option value="ghazal">غزل 🌸</option>
+                <option value="kiarash">کیارش 💙</option>
+                <option value="kiasha">کیاشا 💚</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">فیلتر دسته‌بندی</span>
+              <select id="dad-category-filter" onchange="renderApp()" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low py-gutter-sm px-gutter-md text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+                <option value="all">همه دسته‌بندی‌ها</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">وضعیت و ترتیب</span>
+              <select id="dad-status-filter" onchange="renderApp()" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low py-gutter-sm px-gutter-md text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+                <option value="all">همه وضعیت‌ها</option>
+                <option value="pending">فقط در انتظار خرید 🛒</option>
+                <option value="purchased">فقط خریداری‌شده ✅</option>
+              </select>
+            </label>
+          </div>
+
+          <!-- Dad's Filtered Product Grid -->
+          <div id="dad-notes-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md items-stretch">
+            <!-- Rendered by JS -->
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- MODAL 1: ADD / EDIT PRODUCT -->
+  <dialog id="product-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" class="rounded-xl bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant p-gutter-lg shadow-xl max-w-lg w-full">
+    <form id="product-form" onsubmit="handleProductSubmit(event)" class="space-y-gutter-md" novalidate>
+      <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+        <div>
+          <h2 id="product-modal-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">افزودن محصول جدید</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">یادداشت جدید روی درب یخچال بچسبانید.</p>
+        </div>
+        <button type="button" onclick="closeProductModal()" aria-label="بستن پنجره" class="w-9 h-9 rounded-full bg-light-surface-container-low flex items-center justify-center text-light-on-surface-variant hover:bg-fridge-ice">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </header>
+
+      <input type="hidden" id="form-item-id">
+
+      <div class="space-y-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">نام محصول <span class="text-light-error">*</span></span>
+          <input id="form-name" type="text" required placeholder="مثلاً: شیر پرچرب کاله" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+          <span id="form-name-error" hidden role="alert" data-design-text-token="label-sm" class="font-label text-label-sm text-light-error">لطفاً نام محصول را وارد کنید.</span>
+        </label>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">دسته‌بندی محصول</span>
+            <select id="form-category" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+            </select>
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">تعداد موردنیاز</span>
+            <input id="form-qty" type="number" min="1" max="99" value="1" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-light-primary">
+          </label>
+        </div>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">توضیحات تکمیلی (اختیاری)</span>
+          <textarea id="form-notes" rows="2" placeholder="مثلاً: برند خاص، وزن یا نکته مهم برای خرید..." class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary"></textarea>
+        </label>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">تصویر محصول (اختیاری)</span>
+          <input id="form-image" type="file" accept="image/*" onchange="handleImageUpload(event)" class="w-full text-body-md text-light-on-surface-variant file:ml-gutter-sm file:py-gutter-xs file:px-gutter-md file:rounded-md file:border-0 file:bg-fridge-ice file:text-light-primary file:font-label file:text-label-sm hover:file:bg-fridge-frost">
+          <div id="form-image-preview-wrap" hidden class="mt-gutter-xs flex items-center gap-gutter-sm">
+            <img id="form-image-preview" src alt="پیش‌نمایش محصول" class="w-14 h-14 rounded-md object-cover border border-light-outline-variant">
+            <button type="button" onclick="clearUploadedImage()" class="text-label-sm font-label text-light-error hover:underline">حذف تصویر</button>
+          </div>
+        </label>
+      </div>
+
+      <footer class="flex items-center justify-end gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+        <button type="button" onclick="closeProductModal()" class="px-gutter-md py-gutter-sm rounded-md bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high">
+          <span data-design-text-token="label-lg">انصراف</span>
+        </button>
+        <button type="submit" class="px-gutter-lg py-gutter-sm rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
+          <span data-design-text-token="label-lg">ثبت در یخچال</span>
+        </button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- MODAL 2: DELETE CONFIRMATION -->
+  <dialog id="delete-modal" role="alertdialog" data-component-id="modal-alert" data-component-type="modal" data-component-variant="alert" class="rounded-xl bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant p-gutter-lg shadow-xl max-w-sm w-full">
+    <header class="mb-gutter-sm flex items-center gap-gutter-sm">
+      <i data-lucide="trash-2" class="w-5 h-5 text-light-error" aria-hidden="true"></i>
+      <h2 data-design-text-token="title-md" class="font-title text-title-md">حذف این محصول؟</h2>
+    </header>
+    <p id="delete-modal-desc" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mb-gutter-lg">
+      آیا مطمئن هستید که می‌خواهید این یادداشت را از روی یخچال حذف کنید؟
+    </p>
+    <footer class="flex items-center justify-end gap-gutter-sm">
+      <button type="button" onclick="closeDeleteModal()" class="px-gutter-md py-gutter-sm rounded-md bg-light-surface-container text-light-on-surface font-label text-label-lg">انصراف</button>
+      <button type="button" onclick="confirmDelete()" class="px-gutter-md py-gutter-sm rounded-md bg-light-error text-light-on-error font-label text-label-lg">بله، حذف شود</button>
+    </footer>
+  </dialog>
+
+  <!-- MODAL 3: SUPABASE SYNC SETTINGS -->
+  <dialog id="sync-modal" class="rounded-xl bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant p-gutter-lg shadow-xl max-w-md w-full">
+    <form onsubmit="saveSupabaseConfig(event)" class="space-y-gutter-md">
+      <header class="flex items-center justify-between pb-gutter-sm border-b border-light-outline-variant">
+        <div class="flex items-center gap-gutter-sm">
+          <i data-lucide="cloud" class="w-5 h-5 text-light-primary" aria-hidden="true"></i>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md">همگام‌سازی آنلاین (Supabase)</h2>
+        </div>
+        <button type="button" onclick="closeSyncModal()" aria-label="بستن" class="w-8 h-8 rounded-full bg-light-surface-container-low flex items-center justify-center">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </header>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+        اطلاعات به‌صورت خودکار در حافظه مرورگر ذخیره می‌شوند. برای همگام‌سازی لحظه‌ای بین گوشی بچه‌ها و پدر، مشخصات پروژه Supabase خود را وارد کنید (جدول <code class="font-mono text-mono-sm">fridge_items</code>).
+      </p>
+      <label class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Supabase URL</span>
+        <input id="sb-url" type="url" dir="ltr" placeholder="https://xyzcompany.supabase.co" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-mono text-mono-sm">
+      </label>
+      <label class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Supabase Anon Key</span>
+        <input id="sb-key" type="text" dir="ltr" placeholder="eyJhbGciOiJIUzI1NiIsInR5cCI6..." class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-mono text-mono-sm">
+      </label>
+      <footer class="flex items-center justify-end gap-gutter-sm pt-gutter-sm">
+        <button type="button" onclick="closeSyncModal()" class="px-gutter-md py-gutter-sm rounded-md bg-light-surface-container text-light-on-surface font-label text-label-lg">بستن</button>
+        <button type="submit" class="px-gutter-lg py-gutter-sm rounded-md bg-light-primary text-light-on-primary font-label text-label-lg">ذخیره و اتصال</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" hidden role="status" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-on-surface text-light-surface-container-lowest shadow-lg">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-note-purchased" aria-hidden="true"></i>
+    <span id="toast-message" data-design-text-token="label-lg" class="font-label text-label-lg"></span>
+  </div>
+
+  <script data-stitch-original-script="1eec56452dddcc39===../../images/avatar_ghazal.jpg|||668472bf50353bfd===../../images/avatar_kiarash.jpg|||6dddd299f9b39cda===../../images/avatar_kiasha.jpg">
+    const MEMBERS = {
+      ghazal: {
+        id: 'ghazal',
+        name: 'غزل 🌸',
+        shortName: 'غزل',
+        avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrCH6EpTzo-1BhWks5HUEqfwkw8LjWPDOO61Nypu8cumC9vQKzjYAIHssJU4xfrS3YGkzty8wpNdR_pEERvl0LMUfOj-StjSK5-0TrTYyaHPPjCYvw-p-1wXFP91jKQS-KtblzGDrOBXDFvFVAqf_cv7rrx3YC9foDdYye7xrtg8N5qwEQBAcUxGtGGKseEIVBN4KUwKr1-qsJAxD0VmmF-BJAEO-JiC30okHwvMkOhKCnsEpf8C',
+        accentClass: 'text-ghazal-accent',
+        bgClass: 'bg-ghazal-tint',
+        borderClass: 'border-ghazal-accent',
+        magnetBg: 'bg-ghazal-accent'
+      },
+      kiarash: {
+        id: 'kiarash',
+        name: 'کیارش 💙',
+        shortName: 'کیارش',
+        avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrDsWnuSZW5D77YIqFPB-3wPznnB_XBWezFwZyZpFzVtr4tWnXb91GAiwfoz0CvbMclAn9wuPalMCDF-b9ekdsla4ApTB4P5GLxJGx5OMA683l2gBVbcdsJLVh5oy5a9F4LfEgwdWFUlsUfT5B5QrbLOGmnojzUeg9kqOaNSxt6bAper_K0Ln77jfti6vL8R0OdQ2oXNQoC3XiNChkAt_wsqkwSaPpXiBLDilEagD0YFlxyn8Y6meR3i',
+        accentClass: 'text-kiarash-accent',
+        bgClass: 'bg-kiarash-tint',
+        borderClass: 'border-kiarash-accent',
+        magnetBg: 'bg-kiarash-accent'
+      },
+      kiasha: {
+        id: 'kiasha',
+        name: 'کیاشا 💚',
+        shortName: 'کیاشا',
+        avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrAAkbBwAeKftQZ6BX2UlqLiuKIDkYKocZDLB1FaKzw8faawmw60DuvZn_RIT1UjCWBPaksOzMRloBmuGgHYIWwoGQxoRP0gyEKYOapQIshh8r68VXNLpl538Ax3vVEDzl6mkQh19BfY3i3v718WH6vdP6MmN6kzBKtEPlp-qOjqaBP4Xbz78_NeY6CDwY4IYyXncSKV-rjte9Xs28t1_CNlXXrfwMCsQfmdcY6sXNZJzlf0je6vhw',
+        accentClass: 'text-kiasha-accent',
+        bgClass: 'bg-kiasha-tint',
+        borderClass: 'border-kiasha-accent',
+        magnetBg: 'bg-kiasha-accent'
+      }
+    };
+
+    const CATEGORIES = [
+      'مواد غذایی',
+      'میوه و سبزیجات',
+      'لبنیات',
+      'تنقلات',
+      'نوشیدنی',
+      'لوازم بهداشتی',
+      'لوازم خانه',
+      'سایر موارد'
+    ];
+
+    const STORAGE_KEY = 'family_fridge_items_v1';
+    const SB_CONFIG_KEY = 'family_fridge_supabase_v1';
+
+    const DEFAULT_ITEMS = [
+      {
+        id: 'item-1',
+        memberId: 'ghazal',
+        name: 'توت‌فرنگی تازه',
+        category: 'میوه و سبزیجات',
+        qty: 2,
+        notes: 'بسته‌های درشت و شیرین برای اسموتی',
+        image: '',
+        requested: true,
+        status: 'pending',
+        createdAt: '۱۴۰۳/۱۰/۰۸',
+        timestamp: 1735550000000,
+        purchasedAt: ''
+      },
+      {
+        id: 'item-2',
+        memberId: 'ghazal',
+        name: 'شامپو نرم‌کننده',
+        category: 'لوازم بهداشتی',
+        qty: 1,
+        notes: 'مدل مخصوص موهای خشک',
+        image: '',
+        requested: true,
+        status: 'purchased',
+        createdAt: '۱۴۰۳/۱۰/۰۷',
+        timestamp: 1735450000000,
+        purchasedAt: '۱۴۰۳/۱۰/۰۸'
+      },
+      {
+        id: 'item-3',
+        memberId: 'kiarash',
+        name: 'شیر پرچرب کاله',
+        category: 'لبنیات',
+        qty: 3,
+        notes: 'بطری آبی‌رنگ کم‌لاکتوز یا پرچرب',
+        image: '',
+        requested: true,
+        status: 'pending',
+        createdAt: '۱۴۰۳/۱۰/۰۹',
+        timestamp: 1735560000000,
+        purchasedAt: ''
+      },
+      {
+        id: 'item-4',
+        memberId: 'kiarash',
+        name: 'آب پرتقال طبیعی',
+        category: 'نوشیدنی',
+        qty: 2,
+        notes: 'بدون شکر افزوده',
+        image: '',
+        requested: false,
+        status: 'pending',
+        createdAt: '۱۴۰۳/۱۰/۰۶',
+        timestamp: 1735350000000,
+        purchasedAt: ''
+      },
+      {
+        id: 'item-5',
+        memberId: 'kiasha',
+        name: 'چیپس سرکه‌ای و پفک',
+        category: 'تنقلات',
+        qty: 2,
+        notes: 'برای فیلم آخر هفته',
+        image: '',
+        requested: true,
+        status: 'pending',
+        createdAt: '۱۴۰۳/۱۰/۰۹',
+        timestamp: 1735565000000,
+        purchasedAt: ''
+      },
+      {
+        id: 'item-6',
+        memberId: 'kiasha',
+        name: 'دستمال کاغذی جعبه‌ای',
+        category: 'لوازم خانه',
+        qty: 4,
+        notes: 'بسته چهارعددی اقتصادی',
+        image: '',
+        requested: true,
+        status: 'purchased',
+        createdAt: '۱۴۰۳/۱۰/۰۵',
+        timestamp: 1735250000000,
+        purchasedAt: '۱۴۰۳/۱۰/۰۶'
+      }
+    ];
+
+    let state = {
+      view: 'home', // 'home' | 'member' | 'dad'
+      selectedMember: null,
+      items: [],
+      pendingDeleteId: null,
+      uploadedImageData: '',
+      supabase: { url: '', key: '' }
+    };
+
+    function safeReadStorage(key, fallback) {
+      try {
+        const raw = window.localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    function safeWriteStorage(key, value) {
+      try {
+        window.localStorage.setItem(key, JSON.stringify(value));
+      } catch (e) {
+        // Sandboxed origin fallback
+      }
+    }
+
+    function formatPersianDate(date = new Date()) {
+      try {
+        return new Intl.DateTimeFormat('fa-IR', { year: 'numeric', month: '2-digit', day: '2-digit' }).format(date);
+      } catch (e) {
+        return '۱۴۰۳/۱۰/۰۹';
+      }
+    }
+
+    function toPersianDigits(val) {
+      return String(val).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      const text = document.getElementById('toast-message');
+      text.textContent = msg;
+      toast.hidden = false;
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => { toast.hidden = true; }, 2800);
+    }
+
+    async function syncToSupabase(action, item) {
+      if (!state.supabase.url || !state.supabase.key) return;
+      const base = state.supabase.url.replace(/\/$/, '') + '/rest/v1/fridge_items';
+      const headers = {
+        'apikey': state.supabase.key,
+        'Authorization': 'Bearer ' + state.supabase.key,
+        'Content-Type': 'application/json',
+        'Prefer': 'return=minimal'
+      };
+      try {
+        if (action === 'upsert') {
+          await fetch(base, { method: 'POST', headers: { ...headers, 'Prefer': 'resolution=merge-duplicates' }, body: JSON.stringify(item) });
+        } else if (action === 'delete') {
+          await fetch(base + '?id=eq.' + encodeURIComponent(item.id), { method: 'DELETE', headers });
+        }
+      } catch (e) {
+        // Silent offline fallback
+      }
+    }
+
+    async function loadFromSupabase() {
+      if (!state.supabase.url || !state.supabase.key) return;
+      const base = state.supabase.url.replace(/\/$/, '') + '/rest/v1/fridge_items?select=*';
+      try {
+        const res = await fetch(base, {
+          headers: {
+            'apikey': state.supabase.key,
+            'Authorization': 'Bearer ' + state.supabase.key
+          }
+        });
+        if (res.ok) {
+          const rows = await res.json();
+          if (Array.isArray(rows) && rows.length > 0) {
+            state.items = rows;
+            safeWriteStorage(STORAGE_KEY, state.items);
+            renderApp();
+          }
+        }
+      } catch (e) {
+        // Keep local data
+      }
+    }
+
+    function saveItems(action, changedItem) {
+      safeWriteStorage(STORAGE_KEY, state.items);
+      if (action && changedItem) syncToSupabase(action, changedItem);
+    }
+
+    function navigateHome() {
+      state.view = 'home';
+      state.selectedMember = null;
+      renderApp();
+    }
+
+    function navigateMember(memberId) {
+      state.view = 'member';
+      state.selectedMember = memberId;
+      renderApp();
+    }
+
+    function navigateDadPanel() {
+      state.view = 'dad';
+      state.selectedMember = null;
+      renderApp();
+    }
+
+    function renderMemberCards() {
+      const container = document.getElementById('member-cards-row');
+      container.innerHTML = Object.values(MEMBERS).map(m => {
+        const memberItems = state.items.filter(i => i.memberId === m.id);
+        const unpurchased = memberItems.filter(i => i.status === 'pending').length;
+        const isSelected = state.view === 'member' && state.selectedMember === m.id;
+        return `
+          <div
+            role="button"
+            tabindex="0"
+            onclick="navigateMember('${m.id}')"
+            onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();navigateMember('${m.id}');}"
+            data-component-id="card-interactive-2"
+            data-component-type="card"
+            data-component-variant="interactive"
+            class="min-w-[240px] md:min-w-0 snap-start rounded-lg p-gutter-md cursor-pointer transition-transform duration-state-change hover:-translate-y-0.5 ${isSelected ? m.bgClass + ' border-2 ' + m.borderClass + ' shadow-md' : 'bg-light-surface-container-lowest border border-light-outline-variant shadow-sm hover:border-light-primary'}"
+          >
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <img src="${m.avatar}" alt="${m.shortName}" class="w-12 h-12 rounded-full object-cover border-2 border-light-surface-container-lowest shadow-sm">
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">${m.name}</h3>
+                  <p data-design-text-token="label-sm" class="font-label text-label-sm ${m.accentClass} tabular-nums">${toPersianDigits(unpurchased)} محصول خریداری‌نشده</p>
+                </div>
+              </div>
+              <span class="px-gutter-sm py-gutter-xs rounded-full ${m.bgClass} ${m.accentClass} font-label text-label-sm tabular-nums">
+                ${toPersianDigits(memberItems.length)} کل
+              </span>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderProductCard(item, showOwnerBadge = false) {
+      const member = MEMBERS[item.memberId];
+      const isPurchased = item.status === 'purchased';
+      return `
+        <article
+          data-component-id="card-action"
+          data-component-type="card"
+          data-component-variant="action"
+          class="relative rounded-lg p-gutter-md note-shadow border flex flex-col justify-between gap-gutter-sm transition-transform duration-state-change hover:-translate-y-0.5 ${isPurchased ? 'bg-note-purchased border-light-tertiary-container' : 'bg-note-cream border-light-outline-variant'}"
+        >
+          <!-- Colorful Fridge Magnet Pin -->
+          <div class="absolute -top-2 left-1/2 -translate-x-1/2 w-5 h-5 rounded-full ${isPurchased ? 'bg-success' : member.magnetBg} magnet-dot border-2 border-light-surface-container-lowest" aria-hidden="true"></div>
+
+          <div class="space-y-gutter-sm pt-gutter-xs">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div class="space-y-gutter-xs">
+                <div class="flex flex-wrap items-center gap-gutter-xs">
+                  <span class="px-gutter-sm py-0.5 rounded-full bg-fridge-ice text-light-primary font-label text-label-sm">${item.category}</span>
+                  ${showOwnerBadge ? `<span class="px-gutter-sm py-0.5 rounded-full ${member.bgClass} ${member.accentClass} font-label text-label-sm">${member.name}</span>` : ''}
+                </div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface ${isPurchased ? 'line-through opacity-75' : ''}">${item.name}</h3>
+              </div>
+
+              <div class="flex items-center gap-gutter-xs shrink-0">
+                <button type="button" onclick="openProductModal('${item.id}')" aria-label="ویرایش محصول" class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-on-surface-variant hover:bg-fridge-ice hover:text-light-primary flex items-center justify-center">
+                  <i data-lucide="pencil" class="w-3.5 h-3.5"></i>
+                </button>
+                <button type="button" onclick="openDeleteModal('${item.id}')" aria-label="حذف محصول" class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-on-surface-variant hover:bg-light-error-container hover:text-light-error flex items-center justify-center">
+                  <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+                </button>
+              </div>
+            </header>
+
+            ${item.image ? `<img src="${item.image}" alt="${item.name}" class="w-full h-32 object-cover rounded-md border border-light-outline-variant">` : ''}
+
+            ${item.notes ? `<p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">${item.notes}</p>` : ''}
+
+            <!-- Quantity Stepper & Dates -->
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm text-label-sm font-label text-light-on-surface-variant">
+              <div class="flex items-center gap-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant rounded-full px-gutter-xs py-0.5">
+                <button type="button" onclick="changeQty('${item.id}', -1)" aria-label="کاهش تعداد" class="w-6 h-6 rounded-full hover:bg-fridge-ice flex items-center justify-center text-light-on-surface">-</button>
+                <span class="px-gutter-xs tabular-nums text-light-on-surface">${toPersianDigits(item.qty)} عدد</span>
+                <button type="button" onclick="changeQty('${item.id}', 1)" aria-label="افزایش تعداد" class="w-6 h-6 rounded-full hover:bg-fridge-ice flex items-center justify-center text-light-on-surface">+</button>
+              </div>
+              <span class="tabular-nums">ثبت: ${item.createdAt}</span>
+            </div>
+          </div>
+
+          <!-- Status & Actions Footer -->
+          <footer class="pt-gutter-sm border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-xs">
+            ${isPurchased ? `
+              <div class="flex items-center gap-gutter-xs text-light-on-tertiary-container">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-success" aria-hidden="true"></i>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">خریداری شد ✅ (${item.purchasedAt})</span>
+              </div>
+              <button type="button" onclick="togglePurchased('${item.id}')" class="px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface-variant hover:bg-light-surface-container">
+                برگشت به انتظار
+              </button>
+            ` : `
+              <button
+                type="button"
+                onclick="toggleRequest('${item.id}')"
+                class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full border font-label text-label-sm transition-colors duration-state-change ${item.requested ? 'bg-note-pending text-light-secondary border-light-secondary-container' : 'bg-light-surface-container-lowest text-light-on-surface-variant border-light-outline-variant hover:bg-note-pending'}"
+              >
+                <span>${item.requested ? 'لطفاً بخر ❤️ (درخواستی)' : 'لطفاً بخر ❤️'}</span>
+              </button>
+
+              <button
+                type="button"
+                onclick="togglePurchased('${item.id}')"
+                class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-md bg-light-tertiary text-light-on-tertiary font-label text-label-sm hover:opacity-90"
+              >
+                <i data-lucide="check" class="w-3.5 h-3.5" aria-hidden="true"></i>
+                <span>خریداری شد</span>
+              </button>
+            `}
+          </footer>
+        </article>
+      `;
+    }
+
+    function changeQty(id, delta) {
+      const item = state.items.find(i => i.id === id);
+      if (!item) return;
+      item.qty = Math.max(1, Math.min(99, Number(item.qty) + delta));
+      saveItems('upsert', item);
+      renderApp();
+    }
+
+    function toggleRequest(id) {
+      const item = state.items.find(i => i.id === id);
+      if (!item) return;
+      item.requested = !item.requested;
+      saveItems('upsert', item);
+      showToast(item.requested ? 'درخواست خرید ثبت شد ❤️' : 'درخواست خرید لغو شد');
+      renderApp();
+    }
+
+    function togglePurchased(id) {
+      const item = state.items.find(i => i.id === id);
+      if (!item) return;
+      if (item.status === 'pending') {
+        item.status = 'purchased';
+        item.purchasedAt = formatPersianDate();
+        showToast('محصول با موفقیت خریداری شد ✅');
+      } else {
+        item.status = 'pending';
+        item.purchasedAt = '';
+        showToast('محصول به لیست انتظار برگشت');
+      }
+      saveItems('upsert', item);
+      renderApp();
+    }
+
+    function openProductModal(editId = '') {
+      const modal = document.getElementById('product-modal');
+      const title = document.getElementById('product-modal-title');
+      const idInput = document.getElementById('form-item-id');
+      const nameInput = document.getElementById('form-name');
+      const catSelect = document.getElementById('form-category');
+      const qtyInput = document.getElementById('form-qty');
+      const notesInput = document.getElementById('form-notes');
+      const errEl = document.getElementById('form-name-error');
+
+      errEl.hidden = true;
+      state.uploadedImageData = '';
+      document.getElementById('form-image-preview-wrap').hidden = true;
+      document.getElementById('form-image').value = '';
+
+      if (editId) {
+        const item = state.items.find(i => i.id === editId);
+        if (!item) return;
+        title.textContent = 'ویرایش محصول';
+        idInput.value = item.id;
+        nameInput.value = item.name;
+        catSelect.value = item.category;
+        qtyInput.value = item.qty;
+        notesInput.value = item.notes || '';
+        if (item.image) {
+          state.uploadedImageData = item.image;
+          document.getElementById('form-image-preview').src = item.image;
+          document.getElementById('form-image-preview-wrap').hidden = false;
+        }
+      } else {
+        title.textContent = 'افزودن محصول جدید';
+        idInput.value = '';
+        nameInput.value = '';
+        catSelect.value = CATEGORIES[0];
+        qtyInput.value = 1;
+        notesInput.value = '';
+      }
+
+      if (typeof modal.showModal === 'function') modal.showModal();
+    }
+
+    function closeProductModal() {
+      const modal = document.getElementById('product-modal');
+      if (typeof modal.close === 'function') modal.close();
+    }
+
+    function handleImageUpload(e) {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        state.uploadedImageData = String(reader.result || '');
+        document.getElementById('form-image-preview').src = state.uploadedImageData;
+        document.getElementById('form-image-preview-wrap').hidden = false;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function clearUploadedImage() {
+      state.uploadedImageData = '';
+      document.getElementById('form-image').value = '';
+      document.getElementById('form-image-preview-wrap').hidden = true;
+    }
+
+    function handleProductSubmit(e) {
+      e.preventDefault();
+      const id = document.getElementById('form-item-id').value;
+      const name = document.getElementById('form-name').value.trim();
+      const category = document.getElementById('form-category').value;
+      const qty = Math.max(1, Number(document.getElementById('form-qty').value) || 1);
+      const notes = document.getElementById('form-notes').value.trim();
+      const errEl = document.getElementById('form-name-error');
+
+      if (!name) {
+        errEl.hidden = false;
+        document.getElementById('form-name').focus();
+        return;
+      }
+      errEl.hidden = true;
+
+      if (id) {
+        const item = state.items.find(i => i.id === id);
+        if (item) {
+          item.name = name;
+          item.category = category;
+          item.qty = qty;
+          item.notes = notes;
+          item.image = state.uploadedImageData;
+          saveItems('upsert', item);
+          showToast('تغییرات محصول ذخیره شد ✨');
+        }
+      } else {
+        const targetMember = state.selectedMember || 'ghazal';
+        const newItem = {
+          id: 'item-' + Date.now(),
+          memberId: targetMember,
+          name,
+          category,
+          qty,
+          notes,
+          image: state.uploadedImageData,
+          requested: true,
+          status: 'pending',
+          createdAt: formatPersianDate(),
+          timestamp: Date.now(),
+          purchasedAt: ''
+        };
+        state.items.unshift(newItem);
+        saveItems('upsert', newItem);
+        showToast('محصول با موفقیت به یخچال اضافه شد 🎉');
+      }
+
+      closeProductModal();
+      renderApp();
+    }
+
+    function openDeleteModal(id) {
+      state.pendingDeleteId = id;
+      const modal = document.getElementById('delete-modal');
+      if (typeof modal.showModal === 'function') modal.showModal();
+    }
+
+    function closeDeleteModal() {
+      state.pendingDeleteId = null;
+      const modal = document.getElementById('delete-modal');
+      if (typeof modal.close === 'function') modal.close();
+    }
+
+    function confirmDelete() {
+      if (!state.pendingDeleteId) return;
+      const removed = state.items.find(i => i.id === state.pendingDeleteId);
+      state.items = state.items.filter(i => i.id !== state.pendingDeleteId);
+      saveItems('delete', removed);
+      closeDeleteModal();
+      showToast('محصول از لیست حذف شد');
+      renderApp();
+    }
+
+    function openSyncModal() {
+      document.getElementById('sb-url').value = state.supabase.url || '';
+      document.getElementById('sb-key').value = state.supabase.key || '';
+      document.getElementById('sync-modal').showModal();
+    }
+
+    function closeSyncModal() {
+      document.getElementById('sync-modal').close();
+    }
+
+    function saveSupabaseConfig(e) {
+      e.preventDefault();
+      state.supabase = {
+        url: document.getElementById('sb-url').value.trim(),
+        key: document.getElementById('sb-key').value.trim()
+      };
+      safeWriteStorage(SB_CONFIG_KEY, state.supabase);
+      closeSyncModal();
+      updateSyncBadge();
+      if (state.supabase.url && state.supabase.key) {
+        loadFromSupabase();
+        showToast('اتصال به Supabase ذخیره شد ☁️');
+      } else {
+        showToast('حالت ذخیره‌سازی محلی فعال است');
+      }
+    }
+
+    function updateSyncBadge() {
+      const label = document.getElementById('sync-status-label');
+      label.textContent = (state.supabase.url && state.supabase.key) ? 'همگام‌سازی ابری فعال' : 'ذخیره محلی';
+    }
+
+    function renderApp() {
+      renderMemberCards();
+
+      const pendingCount = state.items.filter(i => i.status === 'pending').length;
+      document.getElementById('dad-pending-badge').textContent = toPersianDigits(pendingCount);
+
+      const viewHome = document.getElementById('view-home');
+      const viewMember = document.getElementById('view-member');
+      const viewDad = document.getElementById('view-dad');
+
+      viewHome.hidden = state.view !== 'home';
+      viewMember.hidden = state.view !== 'member';
+      viewDad.hidden = state.view !== 'dad';
+
+      if (state.view === 'home') {
+        const sortDir = document.getElementById('home-sort-select').value;
+        const sorted = [...state.items].sort((a, b) => sortDir === 'newest' ? b.timestamp - a.timestamp : a.timestamp - b.timestamp);
+        const grid = document.getElementById('home-notes-grid');
+        grid.innerHTML = sorted.length
+          ? sorted.map(item => renderProductCard(item, true)).join('')
+          : '<div class="col-span-full text-center py-gutter-xl text-light-on-surface-variant">هنوز یادداشتی روی یخچال نیست!</div>';
+      }
+
+      if (state.view === 'member' && state.selectedMember) {
+        const m = MEMBERS[state.selectedMember];
+        const banner = document.getElementById('member-banner');
+        banner.className = `flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-md rounded-lg p-gutter-md border ${m.bgClass} ${m.borderClass}`;
+        document.getElementById('member-view-avatar').src = m.avatar;
+        document.getElementById('member-view-avatar').alt = m.shortName;
+        document.getElementById('member-view-title').textContent = `لیست خرید ${m.name}`;
+
+        const memberItems = state.items.filter(i => i.memberId === m.id);
+        const pending = memberItems.filter(i => i.status === 'pending').length;
+        document.getElementById('member-view-stats').textContent = `${toPersianDigits(memberItems.length)} محصول ثبت‌شده • ${toPersianDigits(pending)} محصول در انتظار خرید`;
+
+        const sortDir = document.getElementById('member-sort-select').value;
+        const sorted = [...memberItems].sort((a, b) => sortDir === 'newest' ? b.timestamp - a.timestamp : a.timestamp - b.timestamp);
+        const grid = document.getElementById('member-notes-grid');
+        grid.innerHTML = sorted.length
+          ? sorted.map(item => renderProductCard(item, false)).join('')
+          : `<div class="col-span-full text-center py-gutter-xl bg-note-cream rounded-lg border border-light-outline-variant text-light-on-surface-variant">لیست خرید ${m.shortName} فعلاً خالی است. اولین محصول را اضافه کنید!</div>`;
+      }
+
+      if (state.view === 'dad') {
+        const total = state.items.length;
+        const pending = state.items.filter(i => i.status === 'pending').length;
+        const purchased = state.items.filter(i => i.status === 'purchased').length;
+
+        document.getElementById('stat-total').textContent = toPersianDigits(total);
+        document.getElementById('stat-pending').textContent = toPersianDigits(pending);
+        document.getElementById('stat-purchased').textContent = toPersianDigits(purchased);
+
+        const q = document.getElementById('dad-search-input').value.trim().toLowerCase();
+        const mf = document.getElementById('dad-member-filter').value;
+        const cf = document.getElementById('dad-category-filter').value;
+        const sf = document.getElementById('dad-status-filter').value;
+
+        const filtered = state.items.filter(i => {
+          if (mf !== 'all' && i.memberId !== mf) return false;
+          if (cf !== 'all' && i.category !== cf) return false;
+          if (sf !== 'all' && i.status !== sf) return false;
+          if (q && !i.name.toLowerCase().includes(q) && !(i.notes || '').toLowerCase().includes(q)) return false;
+          return true;
+        }).sort((a, b) => b.timestamp - a.timestamp);
+
+        const grid = document.getElementById('dad-notes-grid');
+        grid.innerHTML = filtered.length
+          ? filtered.map(item => renderProductCard(item, true)).join('')
+          : '<div class="col-span-full text-center py-gutter-xl bg-note-cream rounded-lg border border-light-outline-variant text-light-on-surface-variant">محصولی با این فیلترها پیدا نشد.</div>';
+      }
+
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function initApp() {
+      const catOptions = CATEGORIES.map(c => `<option value="${c}">${c}</option>`).join('');
+      document.getElementById('form-category').innerHTML = catOptions;
+      document.getElementById('dad-category-filter').innerHTML = '<option value="all">همه دسته‌بندی‌ها</option>' + catOptions;
+
+      state.items = safeReadStorage(STORAGE_KEY, DEFAULT_ITEMS);
+      state.supabase = safeReadStorage(SB_CONFIG_KEY, { url: '', key: '' });
+      updateSyncBadge();
+      renderApp();
+      if (state.supabase.url && state.supabase.key) {
+        loadFromSupabase();
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', initApp);
+  </script>
+
+
+</body></html>
